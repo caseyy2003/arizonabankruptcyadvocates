@@ -1,3 +1,5 @@
+import AttorneyBio from "@/components/AttorneyBio/AttorneyBio";
+import { attorney, mediaPublications } from "@/content/Attorney";
 import GuideCards from "@/components/RelatedArticles/GuideCards";
 import styles from "@/styles/Home.module.css";
 
@@ -36,8 +38,9 @@ const summaries = {
 export default function Home() {
   return (
     <>
+      <AttorneyBio attorney={attorney} publications={mediaPublications} />
       <GuideCards summaries={summaries} />
-      <section id="about" className={"container " + styles.about}>
+      <section className={"container " + styles.about}>
         <div>
           <p className="eyebrow">About our practice</p>
           <h2>What happens at your first consultation?</h2>
