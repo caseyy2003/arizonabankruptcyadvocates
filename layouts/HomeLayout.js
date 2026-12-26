@@ -7,7 +7,7 @@ export default function HomeLayout({ page, children }) {
   return (
     <>
       <PageMeta page={page} />
-      <Hero title={page.title} intro={page.intro} />
+      <Hero eyebrow={page.eyebrow} title={page.headline} intro={page.intro} />
       {children}
       <div className="container">
         <FAQ items={page.faqs} />

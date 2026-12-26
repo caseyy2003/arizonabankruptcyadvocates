@@ -1,8 +1,10 @@
 import GuideCards from "@/components/RelatedArticles/GuideCards";
 import styles from "@/styles/Home.module.css";
 
+export const eyebrow = "Serving Mesa and the East Valley";
+export const headline = "Mesa Bankruptcy Attorneys";
 export const intro =
-  "Find out which debts you could clear, what you could keep, and whether filing makes sense for you.";
+  "Find out which debts you can eliminate, what property you can keep, and whether Chapter 7 or Chapter 13 bankruptcy makes sense for you.";
 
 export const faqs = [
   {
