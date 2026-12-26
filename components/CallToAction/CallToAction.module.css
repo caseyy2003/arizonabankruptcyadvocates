@@ -1,0 +1,17 @@
+.section {
+  background: var(--ink);
+  color: white;
+  padding: clamp(2.5rem, 4vw, 4rem) 0;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.section h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: white;
+  margin-bottom: 0.5rem;
+}

@@ -1,0 +1,13 @@
+:root {
+  --ink: #102b42;
+  --night: #0a2034;
+  --body: #3c5060;
+  --gold: #efbd75;
+  --copper: #945522;
+  --line: #dedfdc;
+  --paper: #faf8f4;
+  --serif: "Source Serif", Georgia, serif;
+  --sans: "Source Sans", Arial, sans-serif;
+  --gutter: clamp(1.25rem, 6.7vw, 7.5rem);
+  --section: clamp(3.5rem, 6vw, 6rem);
+}

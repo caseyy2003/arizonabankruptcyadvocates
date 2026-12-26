@@ -1,0 +1,99 @@
+.hero {
+  isolation: isolate;
+  position: relative;
+  background: var(--night);
+  color: white;
+}
+.photo {
+  object-fit: cover;
+  object-position: 58% 38%;
+  z-index: -2;
+}
+.hero::before {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 26, 44, 0.97) 0%,
+    rgba(9, 31, 52, 0.86) 26%,
+    rgba(9, 27, 48, 0.55) 45%,
+    rgba(9, 27, 48, 0.05) 73%
+  );
+  z-index: -1;
+}
+.content {
+  padding-block: clamp(2.35rem, 3.25vw, 3.25rem);
+}
+.hero h1 {
+  color: white;
+  font-size: clamp(3rem, 4.8vw, 4.45rem);
+  font-weight: 500;
+  max-width: 17ch;
+  line-height: 1.025;
+  margin: 1rem 0;
+  letter-spacing: -0.04em;
+  text-wrap: initial;
+}
+.hero .intro {
+  font-size: clamp(1.16rem, 1.5vw, 1.38rem);
+  max-width: 45ch;
+  line-height: 1.45;
+  margin-bottom: 1.65rem;
+  text-wrap: pretty;
+}
+.content > p:first-child {
+  color: var(--gold);
+}
+@media (max-width: 900px) {
+  .hero::before {
+    background: linear-gradient(
+      90deg,
+      #091f34f7 0%,
+      #0c2239c9 47%,
+      #0b1c3211 95%
+    );
+  }
+  .hero .intro {
+    max-width: 37ch;
+  }
+  .photo {
+    object-position: 65% center;
+  }
+}
+@media (max-width: 660px) {
+  .hero {
+    overflow: hidden;
+  }
+  .content {
+    padding-block: 2.05rem 5.5rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 8.75vw, 3.1rem);
+    line-height: 1.06;
+    margin: 0.9rem 0;
+  }
+  .hero .intro {
+    font-size: 1.07rem;
+    line-height: 1.42;
+    margin-bottom: 1.25rem;
+    max-width: 33ch;
+  }
+  .content > p:first-child {
+    font-size: 0.725rem;
+  }
+  .hero .photo {
+    object-position: 77% center;
+    height: 58% !important;
+    top: auto !important;
+  }
+  .hero::before {
+    background: linear-gradient(
+      180deg,
+      var(--night) 42%,
+      #0a2034ef 48%,
+      #0a2034a9 61%,
+      #0a203400 86%
+    );
+  }
+}

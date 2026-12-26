@@ -1,0 +1,34 @@
+.brand {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
+  text-decoration: none;
+  font-family: var(--serif);
+  font-size: 2.03rem;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 0.095em;
+  color: var(--ink);
+  font-weight: 600;
+}
+.brand img {
+  width: 2.06em;
+  height: auto;
+}
+.brand small {
+  display: block;
+  font: 700 0.327em/1 var(--sans);
+  letter-spacing: 0.156em;
+  margin-top: 0.35em;
+}
+@media (max-width: 1150px) {
+  .brand {
+    font-size: 1.73rem;
+  }
+}
+@media (max-width: 550px) {
+  .brand {
+    font-size: clamp(1.2rem, 5.95vw, 1.65rem);
+    gap: 0.35rem;
+  }
+}
