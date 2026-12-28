@@ -48,6 +48,26 @@
   line-height: 1.5;
   text-wrap: pretty;
 }
+.allServices {
+  margin-top: clamp(1.5rem, 2.4vw, 2rem);
+  text-align: center;
+}
+.allServices a {
+  background: var(--ink);
+  color: white;
+}
+.allServices a:hover {
+  background: #224866;
+}
+.allServices svg {
+  color: var(--gold);
+}
+@media (max-width: 400px) {
+  .allServices a {
+    padding-inline: 0.85rem;
+    gap: 0.5rem;
+  }
+}
 @media (max-width: 1070px) {
   .cards {
     grid-template-columns: repeat(2, 1fr);

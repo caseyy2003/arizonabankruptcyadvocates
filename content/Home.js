@@ -1,6 +1,7 @@
 import GoogleReviews from "@/components/GoogleReviews/GoogleReviews";
 import { mesaReviews } from "@/content/MesaReviews";
 import GuideCards from "@/components/RelatedArticles/GuideCards";
+import { chapters, collections } from "@/content/serviceGuides";
 import ChapterComparison from "@/content/ChapterComparison";
 import styles from "@/styles/Home.module.css";
 
@@ -27,50 +28,7 @@ export const faqs = [
   },
 ];
 
-const guides = [
-  {
-    label: "Chapter 7 Bankruptcy",
-    href: "/chapter-7-bankruptcy",
-    icon: "document",
-    summary:
-      "Find out if you qualify, which debts you could clear and what property you could keep.",
-  },
-  {
-    label: "Chapter 13 Bankruptcy",
-    href: "/chapter-13-bankruptcy",
-    icon: "calendar",
-    summary:
-      "See what goes into a monthly repayment plan and how it could help you catch up on missed payments.",
-  },
-  {
-    label: "Wage Garnishment",
-    href: "/creditor-protection#garnishment",
-    icon: "paycheck",
-    summary:
-      "Learn which paycheck deductions bankruptcy can stop and which may continue after you file.",
-  },
-  {
-    label: "Foreclosure",
-    href: "/creditor-protection#foreclosure",
-    icon: "house",
-    summary:
-      "Learn why the trustee’s sale date matters and how Chapter 13 may help you keep your home.",
-  },
-  {
-    label: "Credit Card Lawsuits",
-    href: "/creditor-protection#lawsuit",
-    icon: "courthouse",
-    summary:
-      "Know what to check on your summons and how filing bankruptcy may affect a pending lawsuit.",
-  },
-  {
-    label: "Vehicle Repossession",
-    href: "/creditor-protection#repossession",
-    icon: "car",
-    summary:
-      "Explore your options if you’ve missed car payments or your lender has already taken the vehicle.",
-  },
-];
+const guides = [...chapters, ...collections];
 
 export default function Home() {
   return (

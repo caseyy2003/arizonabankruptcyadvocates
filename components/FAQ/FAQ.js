@@ -1,9 +1,9 @@
 import styles from "./FAQ.module.css";
-export default function FAQ({ items }) {
+export default function FAQ({ items, title = "Frequently asked questions" }) {
   if (!items?.length) return null;
   return (
     <section className={styles.section} id="faqs">
-      <h2>Frequently asked questions</h2>
+      <h2>{title}</h2>
       <div>
         {items.map(({ question, answer }) => (
           <details key={question}>

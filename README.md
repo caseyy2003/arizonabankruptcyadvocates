@@ -7,7 +7,9 @@ ESLint 10 peer warnings from third-party plugins. No install override is needed.
 
 ## Editing
 
-- Start in `content/Home.js` for the home introduction, guide summaries, process and FAQs.
+- Start in `content/Home.js` for the home introduction, process and FAQs.
+- Edit `content/serviceGuides.js` to update the shared service links. Each `summary` appears on the homepage and each `guidance` appears on the services page. Update `href` once to point both cards to a new guide.
+- Edit the services introduction and additional questions in `content/Services.js`. The page title and search description are in `pages/services/index.js`.
 - For a guide, copy `content/Chapter7.js` and `pages/chapter-7-bankruptcy/index.js`.
   Change the component name, imports, URL slug, title and search description. The slug
   should match the route folder. Edit the visible paragraphs and lists in the content file.

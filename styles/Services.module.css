@@ -1,0 +1,112 @@
+.intro,
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.intro {
+  padding-block: 1.5rem clamp(2rem, 4vw, 3.75rem);
+}
+.intro h1 {
+  font-size: clamp(2.35rem, 4vw, 3.6rem);
+}
+.intro p {
+  margin-top: 1rem;
+  font-size: clamp(1.15rem, 1.5vw, 1.32rem);
+  max-width: 65ch;
+  text-wrap: pretty;
+}
+.group,
+.chapters {
+  padding-block: clamp(2.35rem, 4vw, 4rem);
+  border-top: 1px solid var(--line);
+}
+.group h2,
+.heading h2 {
+  font-size: clamp(1.9rem, 3vw, 2.65rem);
+}
+.deadline {
+  margin-top: 1rem;
+  max-width: 75ch;
+  text-wrap: pretty;
+}
+.links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+  padding: 0;
+  list-style: none;
+}
+.links a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-content: start;
+  align-items: center;
+  gap: 0.7rem 1rem;
+  height: 100%;
+  padding: clamp(1.2rem, 2vw, 1.85rem);
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-decoration: none;
+}
+.links a:hover {
+  border-color: var(--copper);
+}
+.links a:hover h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.links svg:first-child {
+  color: var(--ink);
+}
+.links svg:last-of-type {
+  color: var(--copper);
+}
+.links p {
+  grid-column: 2 / -1;
+  text-wrap: pretty;
+  line-height: 1.5;
+}
+.chapters {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.heading a {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  color: var(--copper);
+  font-weight: 600;
+}
+.heading svg {
+  flex-shrink: 0;
+}
+@media (max-width: 960px) {
+  .links p {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 760px) {
+  .links {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+    margin-top: 1.25rem;
+  }
+  .links a {
+    column-gap: 0.65rem;
+    font-size: 1.06rem;
+  }
+  .links svg:first-child {
+    width: 1.8rem;
+  }
+  .intro {
+    padding-top: 0.8rem;
+  }
+  .heading {
+    gap: 0.65rem;
+  }
+}

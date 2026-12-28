@@ -13,6 +13,7 @@ export const services = [
     label: "Creditor Protection",
     href: "/creditor-protection",
   },
+  { label: "All Bankruptcy Services", href: "/services" },
 ];
 
 export const navigation = [
