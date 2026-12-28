@@ -1,6 +1,7 @@
 import GoogleReviews from "@/components/GoogleReviews/GoogleReviews";
 import { mesaReviews } from "@/content/MesaReviews";
 import GuideCards from "@/components/RelatedArticles/GuideCards";
+import ChapterComparison from "@/content/ChapterComparison";
 import styles from "@/styles/Home.module.css";
 
 export const eyebrow = "Serving Mesa and the East Valley";
@@ -76,6 +77,7 @@ export default function Home() {
     <>
       <GoogleReviews reviews={mesaReviews} />
       <GuideCards guides={guides} />
+      <ChapterComparison />
       <section id="about" className={"container " + styles.about}>
         <div>
           <p className="eyebrow">About our practice</p>

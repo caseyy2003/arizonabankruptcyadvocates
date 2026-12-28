@@ -1,0 +1,128 @@
+.section {
+  padding-block: clamp(2.5rem, 4.5vw, 4.5rem);
+  border-bottom: 1px solid var(--line);
+}
+.section h2 {
+  font-size: clamp(2rem, 3.1vw, 2.85rem);
+}
+.section a {
+  color: var(--copper);
+  font-weight: 600;
+}
+.section a:hover {
+  text-decoration-thickness: 2px;
+}
+.intro {
+  margin-top: 1rem;
+  max-width: 81ch;
+  font-size: clamp(1.125rem, 1.4vw, 1.24rem);
+  text-wrap: pretty;
+}
+.table {
+  width: 100%;
+  table-layout: fixed;
+  margin-block: 1.8rem 1.4rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  line-height: 1.45;
+  font-size: 1.1rem;
+}
+.table th,
+.table td {
+  padding: 1rem clamp(1rem, 1.9vw, 1.65rem);
+  vertical-align: top;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+.table thead th {
+  color: white;
+  background-color: var(--ink);
+  font: 500 1.4rem/1.25 var(--serif);
+}
+.table thead th:first-child {
+  width: 22%;
+  border-top-left-radius: 10px;
+  color: var(--gold);
+  font: 650 1.05rem/1.6 var(--sans);
+}
+.table thead th:last-child {
+  border-top-right-radius: 10px;
+}
+.table tbody th {
+  color: var(--ink);
+  font-weight: 650;
+}
+.table tbody :is(th, td) {
+  border-bottom: 1px solid var(--line);
+}
+.table tbody tr:nth-child(even) {
+  background: var(--paper);
+}
+.table td + td {
+  border-left: 1px solid var(--line);
+}
+.note {
+  max-width: 88ch;
+  text-wrap: pretty;
+}
+.note strong {
+  color: var(--ink);
+}
+.sources {
+  font-size: 1rem;
+  margin-top: 0.75rem;
+}
+@media (max-width: 760px) {
+  .table,
+  .table thead,
+  .table tbody {
+    display: block;
+  }
+  .table {
+    font-size: 1rem;
+  }
+  .table tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .table thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+  .table thead th:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .table thead th:nth-child(2) {
+    border-top-left-radius: 10px;
+  }
+  .table thead th {
+    font-size: 1.2rem;
+    text-align: center;
+    padding: 0.8rem 0.4rem;
+  }
+  .table tbody th {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 0.55rem 0.35rem;
+    background: var(--paper);
+  }
+  .table tbody tr:nth-child(even) {
+    background: white;
+  }
+  .table td {
+    padding: 0.8rem 0.65rem;
+  }
+  .table td:first-of-type {
+    padding-left: 0;
+  }
+  .table td:last-child {
+    padding-right: 0;
+  }
+}
