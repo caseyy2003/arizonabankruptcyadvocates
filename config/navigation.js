@@ -4,17 +4,14 @@ export const services = [
   {
     label: "Chapter 7 Bankruptcy",
     href: "/chapter-7-bankruptcy",
-    icon: "document",
   },
   {
     label: "Chapter 13 Bankruptcy",
     href: "/chapter-13-bankruptcy",
-    icon: "calendar",
   },
   {
     label: "Creditor Protection",
     href: "/creditor-protection",
-    icon: "shield",
   },
 ];
 

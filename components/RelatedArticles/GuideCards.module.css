@@ -46,14 +46,42 @@
 .card p {
   margin-top: 0.6rem;
   line-height: 1.5;
+  text-wrap: pretty;
 }
-@media (max-width: 850px) {
+@media (max-width: 1070px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 700px) {
   .cards {
     grid-template-columns: 1fr;
-    gap: 1.25rem;
+    gap: 0.9rem;
+  }
+  .card {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    column-gap: 0.65rem;
+    padding: 1.15rem;
   }
   .icons {
-    margin-bottom: 0.8rem;
+    display: contents;
+  }
+  .icons svg:first-child {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+  .icons svg:last-child {
+    grid-area: 1 / 3;
+    width: 1.15rem;
+  }
+  .card h3 {
+    font-size: clamp(1.2rem, 5vw, 1.4rem);
+  }
+  .card p {
+    grid-column: 1 / -1;
+    font-size: 1.05rem;
   }
   .services h2 {
     text-align: left;

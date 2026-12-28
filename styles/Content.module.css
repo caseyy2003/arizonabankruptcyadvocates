@@ -83,6 +83,7 @@
 .content h2 {
   font-size: clamp(1.68rem, 2.9vw, 2.1rem);
   margin: 2.1rem 0 0.85rem;
+  scroll-margin-top: 1.5rem;
   line-height: 1.22;
   text-wrap: pretty;
 }

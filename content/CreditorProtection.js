@@ -27,20 +27,52 @@ export default function CreditorProtection({ page }) {
         the missed payments while you make the current ones.
       </p>
 
-      <h2 id="lawsuit">Collection lawsuits</h2>
+      <h2 id="lawsuit">Credit card and other collection lawsuits</h2>
       <p>
-        Keep the summons, complaint, and any hearing notices together. Confirm
-        the response deadline promptly. A bankruptcy filing may pause a pending
-        collection case, but a pause alone does not resolve the debt or remove a
-        judgment lien.
+        If a credit card company or debt buyer sues you, check the summons for
+        the court name, case number and instructions for responding. Write down
+        when you received the papers and confirm your deadline promptly. Keep
+        the complaint and any hearing notices with the summons.
       </p>
       <p>
-        Source:{" "}
-        <a href="https://www.law.cornell.edu/uscode/text/11/362">
-          11 U.S.C. § 362, automatic stay and exceptions
-        </a>
-        .
+        Filing bankruptcy may pause a pending collection case. Scheduling a
+        consultation does not extend your response deadline. If the creditor
+        already has a judgment, bring a copy. A pause in collections alone does
+        not remove a judgment lien.
       </p>
+
+      <h2 id="repossession">Vehicle repossession</h2>
+      <p>
+        <strong>If you still have the car,</strong> filing bankruptcy may pause
+        repossession. To work out whether you can keep it, gather your loan
+        balance, monthly payment and the amount you’re behind. Compare the cost
+        of catching up with what you can afford each month.
+      </p>
+      <p>
+        <strong>If the lender has taken the car,</strong> ask right away whether
+        it has been sold and when any sale is scheduled. Filing bankruptcy does
+        not automatically get the car back. Save any sale notice and speak with
+        an attorney promptly about your options before the sale.
+      </p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>
+          <a href="https://www.law.cornell.edu/uscode/text/11/362">
+            11 U.S.C. § 362, automatic stay and exceptions
+          </a>
+        </li>
+        <li>
+          <a href="https://www.azleg.gov/ars/47/09623.htm">
+            A.R.S. § 47-9623, right to redeem collateral
+          </a>
+        </li>
+        <li>
+          <a href="https://www.supremecourt.gov/opinions/20pdf/19-357_6k47.pdf">
+            U.S. Supreme Court, City of Chicago v. Fulton (PDF)
+          </a>
+        </li>
+      </ul>
     </ArticleLayout>
   );
 }

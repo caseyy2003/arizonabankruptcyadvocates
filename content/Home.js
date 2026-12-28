@@ -26,20 +26,56 @@ export const faqs = [
   },
 ];
 
-const summaries = {
-  "/chapter-7-bankruptcy":
-    "See which debts you may be able to clear without a repayment plan and what property could be at risk.",
-  "/chapter-13-bankruptcy":
-    "Learn how a repayment plan could help you catch up on missed mortgage or car payments.",
-  "/creditor-protection":
-    "Find out when filing can pause a wage garnishment, collection lawsuit, or foreclosure.",
-};
+const guides = [
+  {
+    label: "Chapter 7 Bankruptcy",
+    href: "/chapter-7-bankruptcy",
+    icon: "document",
+    summary:
+      "Find out if you qualify, which debts you could clear and what property you could keep.",
+  },
+  {
+    label: "Chapter 13 Bankruptcy",
+    href: "/chapter-13-bankruptcy",
+    icon: "calendar",
+    summary:
+      "See what goes into a monthly repayment plan and how it could help you catch up on missed payments.",
+  },
+  {
+    label: "Wage Garnishment",
+    href: "/creditor-protection#garnishment",
+    icon: "paycheck",
+    summary:
+      "Learn which paycheck deductions bankruptcy can stop and which may continue after you file.",
+  },
+  {
+    label: "Foreclosure",
+    href: "/creditor-protection#foreclosure",
+    icon: "house",
+    summary:
+      "Learn why the trustee’s sale date matters and how Chapter 13 may help you keep your home.",
+  },
+  {
+    label: "Credit Card Lawsuits",
+    href: "/creditor-protection#lawsuit",
+    icon: "courthouse",
+    summary:
+      "Know what to check on your summons and how filing bankruptcy may affect a pending lawsuit.",
+  },
+  {
+    label: "Vehicle Repossession",
+    href: "/creditor-protection#repossession",
+    icon: "car",
+    summary:
+      "Explore your options if you’ve missed car payments or your lender has already taken the vehicle.",
+  },
+];
 
 export default function Home() {
   return (
     <>
       <GoogleReviews reviews={mesaReviews} />
-      <GuideCards summaries={summaries} />
+      <GuideCards guides={guides} />
       <section id="about" className={"container " + styles.about}>
         <div>
           <p className="eyebrow">About our practice</p>

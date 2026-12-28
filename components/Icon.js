@@ -19,10 +19,32 @@ const paths = {
       <path stroke="var(--copper)" d="m8 16 3 3 5-6" />
     </>
   ),
-  shield: (
+  paycheck: (
     <>
-      <path d="M12 2 3 6v5c0 5 4 9 9 11 5-2 9-6 9-11V6Z" />
-      <path stroke="var(--copper)" d="m8 12 3 3 5-6" />
+      <rect x="2" y="5" width="20" height="14" rx="2" />
+      <path d="M13 10h6m-6 4h4" />
+      <path
+        stroke="var(--copper)"
+        d="M10 9H7.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3H6m2-7v1m0 6v1"
+      />
+    </>
+  ),
+  house: (
+    <>
+      <path d="m2 11 10-9 10 9M5 8.5V21h14V8.5" />
+      <path stroke="var(--copper)" d="M10 21v-8h4v8" />
+    </>
+  ),
+  courthouse: (
+    <>
+      <path d="M2 8 12 3l10 5H2Zm3 3v6m5-6v6m4-6v6m5-6v6M2 21h20" />
+      <path stroke="var(--copper)" d="M4 19h16" />
+    </>
+  ),
+  car: (
+    <>
+      <path d="m4 10 2-5h12l2 5m-16 0h16l2 3v5H2v-5l2-3Zm0 8v2h2v-2m12 0v2h2v-2" />
+      <path stroke="var(--copper)" d="M5 14h3m8 0h3" />
     </>
   ),
 };
