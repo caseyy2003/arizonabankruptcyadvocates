@@ -4,6 +4,7 @@ import CallToAction from "@/components/CallToAction/CallToAction";
 import ConsultLink from "@/components/CallToAction/ConsultLink";
 import FAQ from "@/components/FAQ/FAQ";
 import Icon from "@/components/Icon";
+import ChapterComparison from "@/content/ChapterComparison";
 import { chapters, collections } from "@/content/serviceGuides";
 import styles from "@/styles/Services.module.css";
 
@@ -78,14 +79,15 @@ export default function Services({ title }) {
       </div>
       <section className={styles.chapters} id="bankruptcy-options">
         <div className="container">
-          <div className={styles.heading}>
-            <h2>Bankruptcy options</h2>
-            <Link href="/#chapter-comparison">
-              Compare Chapter 7 and Chapter 13 <Icon name="arrow" size={18} />
-            </Link>
-          </div>
+          <h2>Bankruptcy options</h2>
           <ServiceLinks guides={chapters} />
         </div>
+        <details className={styles.comparison}>
+          <summary className="container">
+            Compare Chapter 7 and Chapter 13 <Icon name="down" size={18} />
+          </summary>
+          <ChapterComparison />
+        </details>
       </section>
       <div className="container">
         <FAQ title="Other debts and life changes" items={questions} />

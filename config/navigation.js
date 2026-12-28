@@ -1,6 +1,6 @@
 import { site } from "./site";
 
-export const services = [
+const bankruptcyTopics = [
   {
     label: "Chapter 7 Bankruptcy",
     href: "/chapter-7-bankruptcy",
@@ -13,12 +13,19 @@ export const services = [
     label: "Creditor Protection",
     href: "/creditor-protection",
   },
-  { label: "All Bankruptcy Services", href: "/services" },
+];
+
+const servicesPage = { label: "Services", href: "/services" };
+
+export const services = [
+  ...bankruptcyTopics,
+  { ...servicesPage, label: "All Bankruptcy Services" },
 ];
 
 export const navigation = [
   { label: "Home", href: "/" },
-  { label: "Bankruptcy", children: services },
+  servicesPage,
+  { label: "Bankruptcy", children: bankruptcyTopics },
   { label: "About Us", href: "/#about" },
   { label: "FAQs", href: "/#faqs" },
   { label: "Contact", href: site.consultation },

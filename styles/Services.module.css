@@ -1,12 +1,9 @@
-.intro,
-.heading {
+.intro {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 1.25rem;
-}
-.intro {
   padding-block: 1.5rem clamp(2rem, 4vw, 3.75rem);
 }
 .intro h1 {
@@ -24,7 +21,7 @@
   border-top: 1px solid var(--line);
 }
 .group h2,
-.heading h2 {
+.chapters h2 {
   font-size: clamp(1.9rem, 3vw, 2.65rem);
 }
 .deadline {
@@ -75,15 +72,33 @@
   background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
-.heading a {
-  display: inline-flex;
-  gap: 0.5rem;
+.comparison {
+  margin-top: 1.25rem;
+}
+.comparison summary {
+  display: flex;
   align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
   color: var(--copper);
   font-weight: 600;
+  list-style: none;
 }
-.heading svg {
+.comparison summary::-webkit-details-marker {
+  display: none;
+}
+.comparison summary:hover {
+  text-decoration: underline;
+}
+.comparison svg {
   flex-shrink: 0;
+}
+.comparison[open] svg {
+  transform: rotate(180deg);
+}
+.comparison > section {
+  padding-block: 1.25rem 0;
+  border: 0;
 }
 @media (max-width: 960px) {
   .links p {
@@ -105,8 +120,5 @@
   }
   .intro {
     padding-top: 0.8rem;
-  }
-  .heading {
-    gap: 0.65rem;
   }
 }
