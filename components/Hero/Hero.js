@@ -15,7 +15,7 @@ export default function Hero({ eyebrow, title, intro }) {
         className={styles.photo}
       />
       <div className={"container " + styles.content}>
-        <p className="eyebrow">{eyebrow}</p>
+        <span className="eyebrow">{eyebrow}</span>
         <h1>{title}</h1>
         <p className={styles.intro}>{intro}</p>
         <ConsultLink />

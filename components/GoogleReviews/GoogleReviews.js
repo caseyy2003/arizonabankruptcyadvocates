@@ -18,7 +18,7 @@ export default function GoogleReviews({ reviews }) {
       <div className={styles.header}>
         <div>
           <p className="eyebrow">Mesa office</p>
-          <h2 id="reviews-heading">What people say about us</h2>
+          <h2 id="reviews-heading">Mesa bankruptcy attorney reviews</h2>
         </div>
         <div className={styles.summary}>
           <div className={styles.rating}>

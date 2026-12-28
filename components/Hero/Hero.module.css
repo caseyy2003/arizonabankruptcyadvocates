@@ -42,7 +42,7 @@
   margin-bottom: 1.65rem;
   text-wrap: pretty;
 }
-.content > p:first-child {
+.content > :global(.eyebrow) {
   color: var(--gold);
 }
 @media (max-width: 900px) {
@@ -79,7 +79,7 @@
     margin-bottom: 1.25rem;
     max-width: 33ch;
   }
-  .content > p:first-child {
+  .content > :global(.eyebrow) {
     font-size: 0.725rem;
   }
   .hero .photo {
