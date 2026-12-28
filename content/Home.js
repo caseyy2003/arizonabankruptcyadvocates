@@ -1,3 +1,5 @@
+import GoogleReviews from "@/components/GoogleReviews/GoogleReviews";
+import { mesaReviews } from "@/content/MesaReviews";
 import GuideCards from "@/components/RelatedArticles/GuideCards";
 import styles from "@/styles/Home.module.css";
 
@@ -36,6 +38,7 @@ const summaries = {
 export default function Home() {
   return (
     <>
+      <GoogleReviews reviews={mesaReviews} />
       <GuideCards summaries={summaries} />
       <section id="about" className={"container " + styles.about}>
         <div>

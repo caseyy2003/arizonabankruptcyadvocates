@@ -1,0 +1,124 @@
+.section {
+  padding-block: clamp(2.25rem, 3.5vw, 3.75rem);
+}
+.header,
+.summary,
+.rating,
+.summary a {
+  display: flex;
+  align-items: center;
+}
+.header {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.1rem;
+}
+.header h2 {
+  font-size: clamp(2rem, 3.1vw, 2.85rem);
+  margin-top: 0.5rem;
+}
+.summary {
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+.rating {
+  gap: 0.6rem;
+  color: var(--ink);
+}
+.rating strong {
+  font: 600 1.85rem/1 var(--serif);
+}
+.stars {
+  position: relative;
+  font:
+    1.5rem/1 Arial,
+    sans-serif;
+  color: #cd8019;
+  letter-spacing: 0.08em;
+}
+.stars::before {
+  content: "★★★★★";
+  color: var(--line);
+}
+.stars span {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.summary a {
+  gap: 0.4rem;
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: var(--copper);
+  text-decoration: none;
+}
+.summary a:hover {
+  text-decoration: underline;
+}
+.summary a svg {
+  transform: rotate(-45deg);
+}
+.summary p,
+.excerpts figcaption {
+  font-size: 0.93rem;
+}
+.excerpts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 2rem;
+}
+.excerpts figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+  padding-inline: clamp(1.25rem, 2.6vw, 2.75rem);
+}
+.excerpts figure:first-child {
+  padding-left: 0;
+}
+.excerpts figure:last-child {
+  padding-right: 0;
+}
+.excerpts figure + figure {
+  border-left: 1px solid var(--line);
+}
+.excerpts blockquote {
+  color: var(--ink);
+  margin: 0;
+  font: 400 clamp(1.2rem, 1.5vw, 1.4rem)/1.45 var(--serif);
+  text-wrap: pretty;
+}
+@media (max-width: 850px) {
+  .excerpts {
+    grid-template-columns: 1fr;
+    margin-top: 1.35rem;
+  }
+  .excerpts figure {
+    padding: 1.25rem 0;
+    gap: 0.55rem;
+    border-top: 1px solid var(--line);
+  }
+  .excerpts figure + figure {
+    border-left: 0;
+  }
+  .excerpts figure:last-child {
+    padding-bottom: 0;
+  }
+}
+@media (max-width: 480px) {
+  .summary {
+    gap: 0.4rem 0.8rem;
+  }
+  .rating strong {
+    font-size: 1.5rem;
+  }
+  .stars {
+    font-size: 1.15rem;
+  }
+  .summary a {
+    font-size: 1rem;
+  }
+}
