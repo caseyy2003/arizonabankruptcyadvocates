@@ -1,18 +1,15 @@
-import PageMeta from "@/lib/seo/PageMeta";
-import Consultation from "@/content/Consultation";
+const CONSULTATION_FORM_URL =
+  "https://form.jotform.com/260117031306037?source=ABA";
 
-const page = {
-  slug: "/consultation-request",
-  title: "Request a Free Consultation",
-  description:
-    "Schedule a free remote consultation with Arizona Bankruptcy Advocates. Find out what to have ready when you call.",
-};
+export function getServerSideProps() {
+  return {
+    redirect: {
+      destination: CONSULTATION_FORM_URL,
+      permanent: false,
+    },
+  };
+}
 
 export default function ConsultationPage() {
-  return (
-    <>
-      <PageMeta page={page} />
-      <Consultation title={page.title} />
-    </>
-  );
+  return null;
 }

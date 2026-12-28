@@ -6,8 +6,6 @@ export const site = {
   legalName: "",
   image: "/img/sonoran-sunset.webp",
   consultation: "/consultation-request",
-  // Set the intake destination only after verifying it with the firm.
-  intakeUrl: process.env.NEXT_PUBLIC_INTAKE_URL || "",
 };
 
 export const phoneHref = "tel:+1" + site.phone.replace(/\D/g, "");

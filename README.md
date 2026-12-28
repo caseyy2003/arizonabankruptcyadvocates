@@ -28,11 +28,12 @@ ESLint 10 peer warnings from third-party plugins. No install override is needed.
 
 This branch is a review foundation, not the full migration. Review the draft copy,
 DBA disclosure, firm details and contact number. Reconcile legacy URLs and redirects.
-The consultation page uses a telephone link. Local development and Vercel previews
-also link to the current site's real form. Do not send test leads. For production
-configure NEXT_PUBLIC_INTAKE_URL with a verified HTTPS form URL (public, no secrets)
-or replace the link with the firm's intake integration. Without it production shows
-phone scheduling only. No client details are stored by this project.
+
+The consultation links point to `/consultation-request`. The route in
+`pages/consultation-request/index.js` temporarily redirects to the shared Jotform
+with `source=ABA` in all environments. Set the hidden field’s unique name in
+Jotform to `source` so submissions record the site. Verify the shared form heading
+and tracking field before launch. Do not send test leads.
 
 The desert scene is AI-generated. Source Sans 3 and Source Serif 4 Latin variable
 fonts are self-hosted with their OFL licenses under public/fonts.
