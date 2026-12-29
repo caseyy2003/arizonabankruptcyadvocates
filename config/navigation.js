@@ -17,10 +17,7 @@ const bankruptcyTopics = [
 
 const servicesPage = { label: "Services", href: "/services" };
 
-export const services = [
-  ...bankruptcyTopics,
-  { ...servicesPage, label: "All Bankruptcy Services" },
-];
+export const services = [...bankruptcyTopics, servicesPage];
 
 export const navigation = [
   { label: "Home", href: "/" },
